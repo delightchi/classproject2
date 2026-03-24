@@ -1,0 +1,99 @@
+.hero {
+  height: 90vh;
+  background: url("img/cafefood4.jpg") center/cover no-repeat;
+}
+
+.overlay {
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #ff4d4d;
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e60000;
+}
+
+h1 {
+  text-align: center;
+}
+.about {
+  text-align: center;
+  box-sizing: border-box;
+  min-height: 1.6;
+}
+span {
+  color: blue;
+  font-weight: bolder;
+  font-size: larger;
+}
+.menu-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.menu {
+  padding: 60px 20px;
+  text-align: center;
+  box-sizing: border-box;
+  border-radius: 10px;
+  color: #e60000;
+}
+
+.menu h1 {
+  margin-bottom: 40px;
+}
+
+/* Container */
+.menu-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Each food box */
+.menu-box {
+  width: 220px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+/* Image */
+.menu-box img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+/* Text */
+.menu-box h3 {
+  margin: 10px 0 5px;
+}
+
+.menu-box p {
+  margin-bottom: 15px;
+  color: #555;
+}
+/* Hover effect */
+.menu-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
